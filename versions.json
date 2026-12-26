@@ -1,0 +1,24 @@
+{
+  "apps": {
+    "com.wishknish.CashCoon": {
+      "name": "CashCoon",
+      "version": "0.1.0",
+      "url": "https://github.com/EugeneTeplitsky/coon-releases/releases"
+    },
+    "com.wishknish.CoonCoon": {
+      "name": "CoonCoon",
+      "version": "0.1.0",
+      "url": "https://github.com/EugeneTeplitsky/coon-releases/releases"
+    },
+    "com.wishknish.GitCoon": {
+      "name": "GitCoon",
+      "version": "0.1.0",
+      "url": "https://github.com/EugeneTeplitsky/coon-releases/releases"
+    },
+    "com.wishknish.RackCoon": {
+      "name": "RackCoon",
+      "version": "0.1.0",
+      "url": "https://github.com/EugeneTeplitsky/coon-releases/releases"
+    }
+  }
+}
